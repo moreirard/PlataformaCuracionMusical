@@ -1,13 +1,14 @@
-**PROGRAMACIÓN CON OBJETOS II**
+**PROGRAMACIÓN ORIENTADA A OBJETOS II**
 
-1er Parcial — Comisiones 3
+1er Parcial — Comisiones 1 y 2
 
 **⚙️ Completar antes del primer push:**
 
-
-| **APELLIDO y NOMBRE** | 
-| **COMISIÓN** |  
-| **DNI** |
+|  |  |
+| --- | --- |
+| **APELLIDO y NOMBRE** |  |
+| **COMISIÓN** |  |
+| **DNI** |  |
 
 📝 Leer el enunciado completo antes de comenzar a resolver.
 
@@ -43,8 +44,9 @@ Se recomienda hacer commits parciales adicionales durante toda la resolución. E
 
 SoundCurator — Sistema de Recomendación de Listas de Reproducción
 
-Una startup de tecnología musical nos encargó modelar el núcleo de su plataforma de recomendación. La plataforma conecta a suscriptores con listas de reproducción curadas por DJs y productores, personalizando cada sugerencia según el perfil del oyente. 
-    NOTA: En ese contexto, "curación musical" no tiene relación con "curar" una enfermedad. Proviene del concepto de curaduría, similar a lo que hace un curador de un museo cuando selecciona cuidadosamente qué obras se exhiben. 
+Una startup de tecnología musical nos encargó modelar el núcleo de su plataforma de recomendación. La plataforma conecta a suscriptores con listas de reproducción curadas por DJs y productores, personalizando cada sugerencia según el perfil del oyente.
+
+Nota: En ese contexto, "curación musical" no tiene relación con "curar" una enfermedad. Proviene del concepto de curaduría, similar a lo que hace un curador de un museo cuando selecciona cuidadosamente qué obras se exhiben.
 
 # **🎼 1. Pistas Musicales**
 
